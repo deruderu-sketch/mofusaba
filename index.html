@@ -2998,13 +2998,13 @@ function update(){
       for(let i=-3;i<=3;i++)bullets.push({x:bx+i*10,y:by,speed:9,dmgMul:i===0?2.8:2.1,beam:true,skinType:sk,trail:[],maxTrail:tl});
     }else if(sk==='thunderbird'){
       // 雷霆ブレス: 5方向電撃拡散
-      for(let aa=-0.45;aa<=0.451;aa+=0.225)bullets.push({x:bx,y:by,speed:4.5,vx:Math.sin(aa)*4.5,dmgMul:0.52,breath:true,life:22,skinType:sk,trail:[],maxTrail:tl});
+      for(let aa=-0.45;aa<=0.451;aa+=0.225)bullets.push({x:bx,y:by,speed:4.5,vx:Math.sin(aa)*4.5,dmgMul:0.52,breath:true,life:60,skinType:sk,trail:[],maxTrail:tl});
     }else if(sk==='celestialdragon'){
       // 天龍の覇気: 5方向超広域天炎ブレス
-      for(let aa=-0.4;aa<=0.401;aa+=0.2)bullets.push({x:bx,y:by,speed:4.5,vx:Math.sin(aa)*4.2,dmgMul:0.65,breath:true,life:24,skinType:sk,trail:[],maxTrail:tl});
+      for(let aa=-0.4;aa<=0.401;aa+=0.2)bullets.push({x:bx,y:by,speed:4.5,vx:Math.sin(aa)*4.2,dmgMul:0.65,breath:true,life:65,skinType:sk,trail:[],maxTrail:tl});
     }else if(sk==='voiddragon'){
       // 虚無の崩壊: 7方向暗黒ブレス大拡散
-      for(let aa=-0.56;aa<=0.561;aa+=0.187)bullets.push({x:bx,y:by,speed:4,vx:Math.sin(aa)*5,dmgMul:0.52,breath:true,life:26,skinType:sk,trail:[],maxTrail:tl});
+      for(let aa=-0.56;aa<=0.561;aa+=0.187)bullets.push({x:bx,y:by,speed:4,vx:Math.sin(aa)*5,dmgMul:0.52,breath:true,life:70,skinType:sk,trail:[],maxTrail:tl});
     }else if(sk==='tiger'){
       // 百獣の王撃: 三角3連射
       bullets.push({x:bx,y:by-5,speed:5.5,dmgMul:0.42,skinType:sk,trail:[],maxTrail:tl});
@@ -3034,7 +3034,7 @@ function update(){
       bullets.push({x:bx,y:by,speed:5,freeze:isIce,dmgMul:0.9,skinType:sk,trail:[],maxTrail:tl});
     }else if(at==='breath'){
       for(let a=-0.3;a<=0.3;a+=0.3){
-        bullets.push({x:bx,y:by,speed:4,vx:Math.sin(a)*3,dmgMul:0.5,breath:true,life:20,skinType:sk,trail:[],maxTrail:tl});}
+        bullets.push({x:bx,y:by,speed:4,vx:Math.sin(a)*3,dmgMul:0.5,breath:true,life:55,skinType:sk,trail:[],maxTrail:tl});}
     }else if(at==='rapid'){
       bullets.push({x:bx,y:by,speed:6,dmgMul:0.4,skinType:sk,trail:[],maxTrail:tl});
     }else if(at==='bounce'){
