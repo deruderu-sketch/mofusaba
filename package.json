@@ -1,0 +1,12 @@
+{
+  "name": "my-first-game",
+  "version": "1.0.0",
+  "description": "Obstacle avoidance game with multiplayer support",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
